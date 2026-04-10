@@ -1,0 +1,29 @@
+.d{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgb(224, 35, 35);
+margin:  20px auto;
+    outline: 6px solid red;
+    transition: all 0.5s ease-in-out 0.1;
+}
+.d:hover{
+    width:80px;
+    height: 90px;
+}
+.fifi{
+    box-shadow: 0px 0px 0px 0px rgb(22, 1, 1);
+    width:50px;
+    background-color: hotpink !important ;
+    padding: 20px;
+    margin:  20px auto;
+transition: width 0.5s ease-in  0.1s;}
+.fifi:hover{
+    width:100px;
+}
+   
+
+
+
+
+
